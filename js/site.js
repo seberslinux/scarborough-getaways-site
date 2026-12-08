@@ -46,12 +46,29 @@
   }
 
   // Booking iframe reports its height
+  // If the calendar has not reported in a few seconds after the page loads (blocked or
+  // slow), show a button to the booking page instead of an empty space. A late report
+  // brings the calendar back.
   var frame = document.getElementById('sg-booking');
+  var fallback = document.getElementById('sg-fallback');
   if (frame) {
+    var reported = false;
     window.addEventListener('message', function (e) {
       if (e.origin !== 'https://book.scarboroughgetaways.com') return;
       var d = e.data || {};
-      if (d.type === 'sg-booking-height') frame.style.height = (Number(d.height) + 8) + 'px';
+      if (d.type !== 'sg-booking-height') return;
+      reported = true;
+      if (fallback) fallback.hidden = true;
+      frame.style.visibility = '';
+      frame.style.height = (Number(d.height) + 8) + 'px';
+    });
+    window.addEventListener('load', function () {
+      setTimeout(function () {
+        if (reported || !fallback) return;
+        frame.style.visibility = 'hidden';
+        frame.style.height = '0';
+        fallback.hidden = false;
+      }, 5000);
     });
   }
 })();

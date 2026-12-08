@@ -220,9 +220,8 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .wall .review{break-inside:avoid;margin-bottom:24px}
 @media(max-width:860px){.wall{columns:1}}
 
-/* host strip */
-.host{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center;max-width:860px;margin:0 auto}
-.host img{width:180px;height:180px;border-radius:50%;object-fit:cover}
-@media(max-width:640px){.host{grid-template-columns:1fr;text-align:center}.host img{margin:0 auto}}
+/* small host line */
+.hostline{display:flex;align-items:center;justify-content:center;gap:12px;margin:34px auto 0;max-width:560px;font-size:.88rem;color:var(--ink-2);text-align:left}
+.hostline img{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none}
 
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

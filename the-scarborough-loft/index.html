@@ -3,245 +3,276 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Scarborough Loft | Sea-view loft with a bath at the window</title>
-<meta name="description" content="An open-plan loft above Scarborough beach with a freestanding bath at a window facing the bay. 176 five-star reviews. Book direct and pay no platform fees.">
+<title>The Scarborough Loft | Private sea-view loft, Scarborough, Cape Peninsula</title>
+<meta name="description" content="A private open-plan loft on the hillside above Scarborough beach, with a freestanding bath at a window over the bay. Sleeps 3. Seasonal rates and direct booking.">
 <link rel="canonical" href="https://scarboroughgetaways.com/the-scarborough-loft/">
 <meta property="og:title" content="The Scarborough Loft">
-<meta property="og:description" content="A bath at the window, the bay below. 176 five-star reviews. Book direct.">
+<meta property="og:description" content="A private loft above Scarborough beach, with a bath at the window and the bay below.">
 <meta property="og:image" content="https://scarboroughgetaways.com/img/loft-bath.webp">
 <link rel="preload" as="image" href="/img/loft-bath.webp">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/baskervville-latin-400-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/fonts/figtree-latin-wght-normal.woff2" crossorigin>
 <link rel="stylesheet" href="/css/site.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%231f5f73'/><path d='M4 19c4-3 8 3 12 0s8 3 12 0' stroke='white' stroke-width='2.4' fill='none'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%2366797a'/><path d='M4 19c4-3 8 3 12 0s8 3 12 0' stroke='white' stroke-width='2.2' fill='none'/></svg>">
 </head>
 <body>
-<!-- Review counts read from the Airbnb listing on 8 Dec 2026: 176 five-star reviews out of 193. Every quote below is a five-star review, in the guest's own words. -->
 
 <nav class="nav">
   <div class="wrap">
     <a class="brand" href="/">Scarborough Getaways</a>
-    <ul>
-      <li><a href="#loft">The Loft</a></li>
-      <li><a href="#gallery">Gallery</a></li>
-      <li><a href="#reviews">Reviews</a></li>
+    <button class="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
+    <ul id="navlinks">
+      <li><a href="/the-scarborough-loft/">The Loft</a></li>
       <li><a href="/hill-top-lodge/">Hill Top Lodge</a></li>
-      <li><a class="btn" href="#booking">Book direct</a></li>
+      <li><a href="/#scarborough">Scarborough</a></li>
+      <li><a href="/#contact">Contact</a></li>
+      <li><a class="btn" href="#stay">Check availability</a></li>
     </ul>
   </div>
 </nav>
 
-<header class="hero tall">
-  <img class="bg" src="/img/loft-bath.webp" alt="Freestanding bath at a window over Scarborough bay" fetchpriority="high">
-  <div class="wrap">
-    <span class="eyebrow">The Scarborough Loft · Cape Peninsula</span>
-    <h1>A bath at the window.<br>The bay below.</h1>
-    <div class="rating"><span class="stars" aria-label="Five stars">★★★★★</span><span>176 five-star reviews</span></div>
-    <div class="facts"><span>Entire loft</span><span>Up to 3 guests</span><span>Sea and mountain views</span></div>
-    <div class="cta"><a class="btn light" href="#booking">Check availability</a><a class="btn ghost" href="#gallery">View the gallery</a></div>
+<header class="hero">
+  <img src="/img/loft-bath.webp" alt="Freestanding bath at a window over Scarborough bay" fetchpriority="high">
+  <div class="over">
+    <div>
+      <h1>The Scarborough Loft</h1>
+      <p>A private loft on the hillside above Scarborough beach, with a freestanding bath at a window over the bay and the Atlantic sunset in view each evening.</p>
+      <span class="pin">Scarborough · Cape Peninsula</span>
+    </div>
   </div>
-  <span class="cue" aria-hidden="true"></span>
 </header>
 
-<section class="strip">
+<div class="dates">
   <div class="wrap">
-    <div><b>176</b><span>five-star reviews</span></div>
-    <div><b>Guest favourite</b><span>on Airbnb</span></div>
-    <div><b>Superhost</b><span>Francesca, hosting for 14 years</span></div>
-    <div><b>Book direct</b><span>no platform fees</span></div>
+    <form data-target="#stay">
+      <div><label for="ci">Check-in</label><input id="ci" name="arrival" type="date"></div>
+      <div><label for="co">Check-out</label><input id="co" name="departure" type="date"></div>
+      <button class="btn" type="submit">Check availability</button>
+    </form>
   </div>
-</section>
+</div>
 
-<section class="intro" id="loft">
+<section class="title" id="loft">
   <div class="wrap">
-    <span class="eyebrow">The Scarborough Loft</span>
-    <p>An open-plan loft beneath the roof of our home on the hill above Scarborough, with <em>the Atlantic on one side</em> and <em>the mountain on the other</em>.</p>
-  </div>
-</section>
+    <div>
+      <h2 style="font-size:clamp(1.9rem,3vw,2.5rem)">The Scarborough Loft</h2>
+      <p class="place">Scarborough, Cape Peninsula, Cape Town, South Africa</p>
+      <p class="summary">A single, generously proportioned room with windows on three sides: the Atlantic to the west, the mountain to the east, and a freestanding bath set at the window that looks down over the bay.</p>
+      <ul class="facts">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>Accommodates <b>3</b></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V8M3 12h18v6M3 16h18M7 12V9h10v3"/></svg>Bedroom <b>Open-plan</b></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3zM6 12V6a2 2 0 0 1 4 0M7 19l-1 2M17 19l1 2"/></svg>Bathroom <b>1</b></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20l9-15 9 15zM3 20h18M12 5v3"/></svg>Views <b>Sea &amp; mountain</b></li>
+      </ul>
 
-<section class="features">
-  <div class="wrap">
+      <details class="last">
+        <summary>Rates</summary>
+        <div class="dbody">
+          <table class="rates">
+            <tr><th>Summer peak <small>16 December – 31 January · minimum 2 nights, 3 over Christmas · New Year nights from R4,000</small></th><td>from R3,000</td></tr>
+            <tr><th>Late summer &amp; autumn <small>February – April · minimum 2 nights</small></th><td>from R2,350</td></tr>
+            <tr><th>Winter <small>May – September · minimum 2 nights</small></th><td>from R2,000</td></tr>
+            <tr><th>Spring <small>October – 15 December · minimum 2 nights</small></th><td>from R2,400</td></tr>
+          </table>
+          <p class="note">Rates are per night for direct bookings and vary with the date and day of the week; the calendar shows the exact rate for your dates. A service and cleaning charge of R500 applies per stay.</p>
+        </div>
+      </details>
 
-    <div class="feature">
-      <div class="pic tall">
-        <img src="/img/loft-bubbles-s.webp" srcset="/img/loft-bubbles-s.webp 900w, /img/loft-bubbles.webp 1440w" sizes="(max-width:860px) 100vw, 640px" alt="Bubble bath at the window with a glass of wine" loading="lazy">
-        <img class="inset" src="/img/loft-tap-s.webp" alt="Water running into the bath" loading="lazy">
-      </div>
-      <div>
-        <span class="num">01</span>
-        <h2>A bath with a view of the bay</h2>
-        <p>A freestanding bath sits at a picture window facing the bay. Draw it in the late afternoon and watch the sun set over the Atlantic.</p>
+      <div class="actions">
+        <a class="btn" href="#stay">Check availability</a>
+        <a class="btn ghost" href="https://wa.me/27713682195?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20The%20Scarborough%20Loft.">Enquire</a>
       </div>
     </div>
 
-    <div class="feature rev">
-      <div class="pic">
-        <img src="/img/loft-view-s.webp" srcset="/img/loft-view-s.webp 900w, /img/loft-view.webp 1800w" sizes="(max-width:860px) 100vw, 640px" alt="The view of the bay from the bed" loading="lazy">
+    <div class="carousel" aria-label="Photographs of the Loft">
+      <div class="track">
+        <button data-full="/img/loft-view.webp"><img src="/img/loft-view-s.webp" srcset="/img/loft-view-s.webp 900w, /img/loft-view.webp 1800w" sizes="(max-width:900px) 100vw, 760px" alt="The view of the bay from the bed"></button>
+        <button data-full="/img/loft-bubbles.webp"><img src="/img/loft-bubbles-s.webp" alt="The bath at the window, with the bay beyond" loading="lazy"></button>
+        <button data-full="/img/loft-open.webp"><img src="/img/loft-open-s.webp" alt="The loft: bath, bed and the doors to the deck" loading="lazy"></button>
+        <button data-full="/img/loft-deck.webp"><img src="/img/loft-deck-s.webp" alt="Two chairs on the private deck above the beach" loading="lazy"></button>
+        <button data-full="/img/loft-dusk-bath.webp"><img src="/img/loft-dusk-bath-s.webp" alt="The bath at sunset" loading="lazy"></button>
+        <button data-full="/img/loft-living.webp"><img src="/img/loft-living-s.webp" alt="The table at the window, sea and mountain beyond" loading="lazy"></button>
+        <button data-full="/img/loft-bedroom.webp"><img src="/img/loft-bedroom-s.webp" alt="The extra-length queen bed" loading="lazy"></button>
+        <button data-full="/img/loft-kitchen.webp"><img src="/img/loft-kitchen-s.webp" alt="The kitchen" loading="lazy"></button>
       </div>
-      <div>
-        <span class="num">02</span>
-        <h2>A bed that faces the sea</h2>
-        <p>The extra-length queen bed looks straight out over the bay, so the view is the first thing you see each morning. In winter, you may spot whales in the bay without leaving the bed.</p>
-      </div>
+      <button class="arrow prev" aria-label="Previous photograph">‹</button>
+      <button class="arrow next" aria-label="Next photograph">›</button>
+      <div class="viewall"><a class="txt" href="#gallery">View all photographs</a></div>
     </div>
-
-    <div class="feature">
-      <div class="pic">
-        <img src="/img/loft-deck-s.webp" srcset="/img/loft-deck-s.webp 900w, /img/loft-deck.webp 1800w" sizes="(max-width:860px) 100vw, 640px" alt="Two chairs on the deck above the beach" loading="lazy">
-        <img class="inset" src="/img/loft-shower-s.webp" alt="The outdoor shower" loading="lazy">
-      </div>
-      <div>
-        <span class="num">03</span>
-        <h2>A private deck above the beach</h2>
-        <p>Step outside to a private deck with an uninterrupted view of the beach and the village. An outdoor shower awaits after a swim, and the beach, the café and the fynbos trails are a short walk away.</p>
-      </div>
-    </div>
-
-    <div class="feature rev" style="margin-bottom:40px">
-      <div class="pic">
-        <img src="/img/loft-wide-s.webp" srcset="/img/loft-wide-s.webp 900w, /img/loft-wide.webp 1800w" sizes="(max-width:860px) 100vw, 640px" alt="The whole loft, light and open, with windows on three sides" loading="lazy">
-        <img class="inset" src="/img/loft-nook-s.webp" alt="The den with a small bed" loading="lazy">
-      </div>
-      <div>
-        <span class="num">04</span>
-        <h2>Light, space and every comfort</h2>
-        <p>One generous open-plan room with windows on three sides. The kitchen is fully equipped, air conditioning keeps summer afternoons cool, and the Wi-Fi stays on through load-shedding. A cosy sleeping nook suits a small child.</p>
-      </div>
-    </div>
-
   </div>
 </section>
 
-<section class="quoteband">
-  <img class="bg" src="/img/loft-dusk.webp" alt="Sunset through the loft windows, with the bath in silhouette" loading="lazy">
+<section class="story">
   <div class="wrap">
-    <span class="stars" aria-label="Five stars">★★★★★</span>
-    <blockquote>“This loft is a sunset-chaser’s dream come true.”</blockquote>
-    <cite>Samantha · December 2024</cite>
+    <div>
+      <h2>“A bath at the window, the bay below”</h2>
+      <div class="prose clip" id="story">
+        <p>The Scarborough Loft occupies the upper floor of a house set high on the hillside above Scarborough beach, at the quiet southern end of the Cape Peninsula. Windows on three sides give it the character of a lookout: to the west the Atlantic fills the view, to the east rise the slopes of the Table Mountain National Park, and below lies the village, the long white beach and the surf.</p>
+        <p>The room is a single open-plan space of generous proportions. A freestanding bath stands at the picture window facing the bay. An extra-length queen bed faces the sea, so the water is the first thing in view each morning. There is a proper kitchen, a dining table at the window, and a sheltered private deck with an outdoor shower for the return from a swim.</p>
+        <p>The light is what guests remember. Mornings arrive over the mountain and turn the bay from grey to blue; late afternoons bring the long Atlantic sunset, best watched from the bath with the window open. In winter, southern right whales pass through the bay and can be seen from the bed.</p>
+        <p>The beach is a seven-minute walk down the hill and the village café five. The fynbos trails of the reserve begin a few minutes up the road. Cape Point and Simon's Town are each fifteen minutes by car, and the Boulders penguin colony twenty. After dark there is little but the sound of the surf and an unusually dark sky.</p>
+        <p>The Loft is finished to the standard that returning guests notice: air conditioning for summer afternoons, Wi-Fi that stays on through load-shedding, good linen and a well-equipped kitchen. A small sleeping nook makes it comfortable for a couple travelling with a young child.</p>
+      </div>
+      <button class="readmore" aria-controls="story" aria-expanded="false">Read more</button>
+    </div>
+
+    <div>
+      <details open>
+        <summary>What we love</summary>
+        <div class="dbody"><ul>
+          <li>The freestanding bath at the window, facing the bay</li>
+          <li>Sunset over the Atlantic from the bath, the bed or the deck</li>
+          <li>Whales in the bay in winter, seen without leaving the bed</li>
+          <li>Windows on three sides: sea, mountain and village</li>
+          <li>The walk down to the beach and the café</li>
+        </ul></div>
+      </details>
+      <details>
+        <summary>What you need to know</summary>
+        <div class="dbody"><ul>
+          <li>The Loft is on the upper floor and is reached by stairs</li>
+          <li>Sleeps two adults, with a sleeping nook for one child</li>
+          <li>No pets; no smoking or vaping</li>
+          <li>Quiet hours from 22:00 to 07:00</li>
+          <li>The Loft is hosted; support is available throughout your stay</li>
+        </ul></div>
+      </details>
+      <details>
+        <summary>Sleeping</summary>
+        <div class="dbody"><ul>
+          <li>Extra-length queen bed facing the sea</li>
+          <li>Sleeping nook with a small bed, suited to a young child</li>
+          <li>Air conditioning</li>
+        </ul></div>
+      </details>
+      <details>
+        <summary>Features</summary>
+        <div class="dbody"><ul>
+          <li>Freestanding bath with a sea view</li>
+          <li>Fully equipped kitchen</li>
+          <li>Private deck overlooking the bay</li>
+          <li>Outdoor shower</li>
+          <li>Wi-Fi with backup power during load-shedding</li>
+          <li>Sea and mountain views from every window</li>
+        </ul></div>
+      </details>
+      <details>
+        <summary>Policies</summary>
+        <div class="dbody"><ul>
+          <li>Check-in from 15:00; check-out by 11:00</li>
+          <li>Minimum stay two nights; three over Christmas</li>
+          <li>Payment by card through Paystack at the time of booking</li>
+          <li>A firm cancellation policy applies; the full terms are shown before payment</li>
+        </ul></div>
+      </details>
+      <details class="last">
+        <summary>Frequently asked questions</summary>
+        <div class="dbody">
+          <p><b>Is the Loft suitable for children?</b><br>For a young child, yes: the sleeping nook is made for one. The Loft sleeps three in all.</p>
+          <p><b>How far is the beach?</b><br>A seven-minute walk down the hill. The village café is five minutes away.</p>
+          <p><b>Is there a view from the bath?</b><br>Yes. The bath stands at a picture window facing the bay.</p>
+          <p><b>What happens during load-shedding?</b><br>The Wi-Fi stays on.</p>
+          <p><b>How do I book?</b><br>Choose your dates in the calendar below and pay by card. Your confirmation arrives by email at once.</p>
+        </div>
+      </details>
+    </div>
   </div>
 </section>
 
-<section id="gallery" class="dark">
-  <div class="wrap">
-    <span class="eyebrow">Gallery</span>
-    <h2>A closer look</h2>
-    <p class="lead" style="margin-bottom:36px">Select any photograph to view it full screen.</p>
-    <div class="gallery">
-      <button class="w2 h2" data-full="/img/loft-open.webp"><img src="/img/loft-open-s.webp" alt="The loft with the bath, the bed and the deck doors" loading="lazy"></button>
-      <button data-full="/img/loft-living.webp"><img src="/img/loft-living-s.webp" alt="The table at the window, sea and mountain beyond" loading="lazy"></button>
-      <button class="h2" data-full="/img/loft-dusk-bath.webp"><img src="/img/loft-dusk-bath-s.webp" alt="The bath at sunset" loading="lazy"></button>
-      <button data-full="/img/loft-bedroom.webp"><img src="/img/loft-bedroom-s.webp" alt="The bed" loading="lazy"></button>
-      <button class="w2" data-full="/img/loft-glow.webp"><img src="/img/loft-glow-s.webp" alt="After sunset, from inside the loft" loading="lazy"></button>
-      <button data-full="/img/loft-kitchen.webp"><img src="/img/loft-kitchen-s.webp" alt="The kitchen" loading="lazy"></button>
-      <button data-full="/img/loft-coffee.webp"><img src="/img/loft-coffee-s.webp" alt="Morning coffee" loading="lazy"></button>
-      <button class="w2" data-full="/img/loft-evening.webp"><img src="/img/loft-evening-s.webp" alt="A glass of wine in the evening sun" loading="lazy"></button>
+<section class="section" id="gallery" style="padding-bottom:0">
+  <div class="carousel wide" aria-label="More photographs of the Loft">
+    <div class="track">
+      <button data-full="/img/loft-glow.webp"><img src="/img/loft-glow-s.webp" alt="After sunset, from inside the loft" loading="lazy"></button>
+      <button data-full="/img/loft-sunset.webp"><img src="/img/loft-sunset-s.webp" alt="Sunset over the Atlantic" loading="lazy"></button>
+      <button data-full="/img/loft-evening.webp"><img src="/img/loft-evening-s.webp" alt="A glass of wine in the evening sun" loading="lazy"></button>
       <button data-full="/img/loft-doors.webp"><img src="/img/loft-doors-s.webp" alt="The doors to the deck" loading="lazy"></button>
+      <button data-full="/img/loft-nook.webp"><img src="/img/loft-nook-s.webp" alt="The sleeping nook" loading="lazy"></button>
+      <button data-full="/img/loft-coffee.webp"><img src="/img/loft-coffee-s.webp" alt="Morning coffee" loading="lazy"></button>
+      <button data-full="/img/loft-shower.webp"><img src="/img/loft-shower-s.webp" alt="The outdoor shower" loading="lazy"></button>
       <button data-full="/img/loft-basins.webp"><img src="/img/loft-basins-s.webp" alt="The basins" loading="lazy"></button>
       <button data-full="/img/loft-wine.webp"><img src="/img/loft-wine-s.webp" alt="Flowers and wine at the window" loading="lazy"></button>
-      <button class="w2" data-full="/img/loft-sunset.webp"><img src="/img/loft-sunset-s.webp" alt="Sunset over the Atlantic" loading="lazy"></button>
-      <button data-full="/img/loft-bath.webp"><img src="/img/loft-bath-s.webp" alt="The bath with a view" loading="lazy"></button>
+      <button data-full="/img/loft-wide.webp"><img src="/img/loft-wide-s.webp" alt="The whole loft, light and open" loading="lazy"></button>
+      <button data-full="/img/loft-dusk.webp"><img src="/img/loft-dusk-s.webp" alt="Dusk through the loft windows" loading="lazy"></button>
+      <button data-full="/img/loft-tap.webp"><img src="/img/loft-tap-s.webp" alt="Water running into the bath" loading="lazy"></button>
     </div>
+    <button class="arrow prev" aria-label="Previous photograph">‹</button>
+    <button class="arrow next" aria-label="Next photograph">›</button>
   </div>
 </section>
 
-<section id="reviews">
+<section class="section stayblock" id="stay">
   <div class="wrap">
-    <div class="revhead">
-      <span class="stars" aria-label="Five stars">★★★★★</span>
-      <h2><b>176</b> five-star reviews</h2>
-      <p class="lead" style="margin:0 auto">From guests of the Loft on Airbnb, in their own words.</p>
-    </div>
-    <div class="wall">
-      <figure class="review"><span class="stars">★★★★★</span><blockquote>“This was the most beautiful Airbnb stay ever! Everything was perfect, from location and interior design to cleanliness and exceptional views.”</blockquote><figcaption>Sarah · June 2023</figcaption></figure>
-      <figure class="review"><span class="stars">★★★★★</span><blockquote>“Just lovely! Such a beautiful view plus the continuous sound of the sea.”</blockquote><figcaption>Mary · December 2026</figcaption></figure>
-      <figure class="review"><span class="stars">★★★★★</span><blockquote>“An absolutely stunning loft with all the amenities one would want. The favourite part is the bath that overlooks the ocean.”</blockquote><figcaption>Nasreen · July 2023</figcaption></figure>
-      <figure class="review"><span class="stars">★★★★★</span><blockquote>“Simply put, the pictures don’t do this place justice! The Scarborough Loft is the perfect hideaway from the city.”</blockquote><figcaption>Ziyanda · September 2024</figcaption></figure>
-      <figure class="review"><span class="stars">★★★★★</span><blockquote>“Our little one loved the cozy bed nook and immediately claimed it as soon as we arrived. We’ll be back!”</blockquote><figcaption>Lerato · December 2024</figcaption></figure>
-      <figure class="review"><span class="stars">★★★★★</span><blockquote>“Best AirBnB we’ve been in a very long time! Highly recommended!”</blockquote><figcaption>Björn · March 2024</figcaption></figure>
-      <figure class="review"><span class="stars">★★★★★</span><blockquote>“The interior of the loft is beautifully designed and creates a perfect space for relaxing.”</blockquote><figcaption>Jana · August 2026</figcaption></figure>
-      <figure class="review"><span class="stars">★★★★★</span><blockquote>“If you are looking for peace, happiness and healing, this is the ideal place. I have stayed here many times and the hosts are fantastic.”</blockquote><figcaption>Nasreen · August 2024</figcaption></figure>
-      <figure class="review"><span class="stars">★★★★★</span><blockquote>“The loft was perfect, quiet, scenic views and close enough to the shops for anything we needed.”</blockquote><figcaption>Mark · August 2024</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section id="details" style="background:var(--sand-2)">
-  <div class="wrap details">
     <div>
-      <span class="eyebrow">Amenities</span>
-      <h2>Everything you need for an unhurried stay</h2>
-      <ul class="amen">
-        <li>Freestanding bath with a sea view</li>
-        <li>Extra-length queen bed</li>
-        <li>Sleeping nook for a small child</li>
-        <li>Fully equipped kitchen</li>
-        <li>Air conditioning</li>
-        <li>Wi-Fi that stays on during load-shedding</li>
-        <li>Private deck overlooking the bay</li>
-        <li>Outdoor shower</li>
-        <li>Beach and café within walking distance</li>
-        <li>Hosts on the property</li>
-      </ul>
-    </div>
-    <div class="card">
-      <h3>Stay details</h3>
-      <dl>
-        <dt>Check-in</dt><dd>From 15:00</dd>
-        <dt>Check-out</dt><dd>By 11:00</dd>
-        <dt>Guests</dt><dd>Up to 3</dd>
-        <dt>Pets</dt><dd>Not permitted</dd>
-        <dt>Smoking</dt><dd>Not permitted, including vaping</dd>
-        <dt>Quiet hours</dt><dd>22:00 to 07:00</dd>
-      </dl>
-      <p class="muted" style="margin:16px 0 0;font-size:.92rem">A firm cancellation policy applies. Full terms are shown before payment.</p>
-    </div>
-  </div>
-</section>
-
-<section id="booking" class="booking">
-  <div class="wrap">
-    <div style="text-align:center">
-      <span class="eyebrow">Book direct</span>
-      <h2>Check availability</h2>
-      <p class="lead" style="margin:0 auto">Select your dates to see the rate. Booking direct means no platform fees, secure card payment and immediate confirmation.</p>
+      <span class="label">Stay at</span>
+      <h2>The Scarborough Loft</h2>
+      <p class="lead" style="margin-top:16px">Choose your dates to see the exact rate. Direct bookings are paid by card through Paystack and confirmed at once by email.</p>
+      <p style="font-size:.92rem;color:var(--ink-2)">Questions before you book? <a class="txt" href="https://wa.me/27713682195?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20The%20Scarborough%20Loft.">Enquire on WhatsApp</a></p>
     </div>
     <div class="frame">
-      <iframe id="sg-booking" src="https://book.scarboroughgetaways.com/book/the-loft?embed=1" title="Book the Scarborough Loft"></iframe>
+      <iframe id="sg-booking" src="https://book.scarboroughgetaways.com/book/the-loft?embed=1" title="Check availability and book the Scarborough Loft"></iframe>
       <div class="bookfallback" id="sg-fallback" hidden>
         <p>The booking calendar opens on our secure booking page.</p>
         <a class="btn" href="https://book.scarboroughgetaways.com/book/the-loft">Check availability and book</a>
       </div>
-      <noscript><p style="text-align:center"><a class="btn" href="https://book.scarboroughgetaways.com/book/the-loft">Check availability and book</a></p></noscript>
-    </div>
-    <p class="muted" style="text-align:center;margin-top:18px;font-size:.92rem">Have a question first? <a href="https://wa.me/27713682195">Message Francesca on WhatsApp</a> or email <a href="mailto:info@scarboroughgetaways.com">info@scarboroughgetaways.com</a>.</p>
-  </div>
-</section>
-
-<section style="background:var(--sand-2)">
-  <div class="wrap">
-    <div class="host">
-      <img src="/img/hosts-s.webp" alt="Francesca and Stephan" loading="lazy">
-      <div>
-        <span class="eyebrow">Your hosts</span>
-        <h3>Francesca and Stephan</h3>
-        <p>The Loft is part of our own home, so we are close at hand whenever you need us. We have welcomed guests for more than fourteen years, and Francesca is an Airbnb Superhost. We are glad to share where to swim, walk and eat.</p>
-        <a class="btn wa" href="https://wa.me/27713682195">Message Francesca on WhatsApp</a>
-      </div>
+      <noscript><p style="text-align:center;padding:40px 0"><a class="btn" href="https://book.scarboroughgetaways.com/book/the-loft">Check availability and book</a></p></noscript>
     </div>
   </div>
 </section>
 
-<div class="sticky">
+<!-- Review counts read from the Airbnb listing on 8 Dec 2026: 176 five-star reviews out of 193. Every quote is a five-star review, in the guest's own words. -->
+<section class="section" id="reviews" style="background:var(--band)">
   <div class="wrap">
-    <div><b>The Scarborough Loft</b><small><span class="stars">★★★★★</span> 176 five-star reviews · No platform fees</small></div>
-    <a class="btn" href="#booking">Check availability</a>
+    <span class="label">What guests say</span>
+    <h2>About the Loft</h2>
+    <div class="quotes">
+      <figure class="quote"><p>“This was the most beautiful Airbnb stay ever! Everything was perfect, from location and interior design to cleanliness and exceptional views.”</p><cite>Sarah · stayed June 2023</cite></figure>
+      <figure class="quote"><p>“Simply put, the pictures don’t do this place justice! The Scarborough Loft is the perfect hideaway from the city.”</p><cite>Ziyanda · stayed September 2024</cite></figure>
+      <figure class="quote"><p>“An absolutely stunning loft with all the amenities one would want. The favourite part is the bath that overlooks the ocean.”</p><cite>Nasreen · stayed July 2023</cite></figure>
+    </div>
+    <p class="srcline">176 five-star reviews on Airbnb, where the Loft is a Guest Favourite. <a class="txt" href="https://www.airbnb.com/rooms/46742610" rel="noopener">Read them on Airbnb</a></p>
   </div>
+</section>
+
+<section class="map" aria-label="Location">
+  <iframe src="https://www.google.com/maps?q=Scarborough,+Cape+Town,+South+Africa&z=13&output=embed" title="Map of Scarborough, Cape Town" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</section>
+
+<div class="bar">
+  <b>The Scarborough Loft</b>
+  <a class="btn" href="#stay">Check availability</a>
 </div>
 
-<footer>
+<footer id="contact">
   <div class="wrap">
-    <div><a class="brand" href="/">Scarborough Getaways</a>Scarborough, Cape Peninsula, South Africa</div>
-    <ul><li><a href="/the-scarborough-loft/">The Scarborough Loft</a></li><li><a href="/hill-top-lodge/">Hill Top Lodge</a></li></ul>
-    <ul><li><a href="https://wa.me/27713682195">WhatsApp +27 71 368 2195</a></li><li><a href="mailto:info@scarboroughgetaways.com">info@scarboroughgetaways.com</a></li></ul>
+    <div class="cols">
+      <div>
+        <h3>Contact us</h3>
+        <p>Scarborough Getaways is on the hill above Scarborough beach, Cape Peninsula, South Africa.</p>
+        <ul>
+          <li><a href="https://wa.me/27713682195">WhatsApp +27 71 368 2195</a></li>
+          <li><a href="mailto:info@scarboroughgetaways.com">info@scarboroughgetaways.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Stays</h3>
+        <ul>
+          <li><a href="/the-scarborough-loft/">The Scarborough Loft</a></li>
+          <li><a href="/hill-top-lodge/">Hill Top Lodge</a></li>
+          <li><a href="/#scarborough">Scarborough</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Book</h3>
+        <ul>
+          <li><a href="/the-scarborough-loft/#stay">Check availability: the Loft</a></li>
+          <li><a href="/hill-top-lodge/#stay">Enquire: Hill Top Lodge</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">
+      <span>© 2026 Scarborough Getaways</span>
+      <span>Hosted by Francesca and Stephan · Francesca is an Airbnb Superhost</span>
+    </div>
   </div>
 </footer>
 

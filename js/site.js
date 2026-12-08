@@ -1,5 +1,4 @@
 (function () {
-  document.documentElement.classList.add('js');
   // Nav turns solid once past the hero
   var nav = document.querySelector('.nav');
   var sticky = document.querySelector('.sticky');
@@ -16,16 +15,6 @@
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
-
-  // Fade-in on scroll
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, { rootMargin: '0px 0px -8% 0px' });
-    document.querySelectorAll('.fade').forEach(function (el) { io.observe(el); });
-  } else {
-    document.querySelectorAll('.fade').forEach(function (el) { el.classList.add('in'); });
-  }
 
   // Lightbox gallery
   var btns = [].slice.call(document.querySelectorAll('.gallery button'));

@@ -10,6 +10,7 @@
 <meta property="og:description" content="Sea views, a private pool, 7 minutes' walk to the beach.">
 <meta property="og:image" content="https://scarboroughgetaways.com/img/lodge-pool.webp">
 <link rel="preload" as="image" href="/img/lodge-pool.webp">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces-latin-opsz-normal.woff2" crossorigin>
 <link rel="stylesheet" href="/css/site.css">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%231f5f73'/><path d='M4 19c4-3 8 3 12 0s8 3 12 0' stroke='white' stroke-width='2.4' fill='none'/></svg>">
 </head>
@@ -27,26 +28,27 @@
   </div>
 </nav>
 
-<header class="hero short">
+<header class="hero tall">
   <img class="bg" src="/img/lodge-pool.webp" alt="The private pool below the lodge with the sea beyond" fetchpriority="high">
   <div class="wrap">
     <span class="eyebrow">Hill Top Lodge</span>
-    <h1>Your own pool,<br>the ocean in every window.</h1>
-    <div class="facts"><span><span class="star">★</span> 4.73</span><span>2 bedrooms</span><span>Up to 4 guests</span><span>7 min walk to the beach</span></div>
+    <h1>Your own pool.<br>The ocean in every window.</h1>
+    <div class="rating"><span class="stars" aria-label="Five stars">★★★★★</span><span>24 five-star reviews</span></div>
+    <div class="facts"><span>Private pool</span><span>2 bedrooms</span><span>Up to 4 guests</span><span>7 min walk to the beach</span></div>
     <div class="cta"><a class="btn light" href="#booking">Ask for your dates</a><a class="btn ghost" href="#gallery">See photos</a></div>
   </div>
 </header>
 
 <section>
   <div class="wrap split">
-    <div class="fade">
+    <div>
       <span class="eyebrow">The house</span>
       <h2>All on one level, made for long days outside</h2>
       <p>Hill Top Lodge is 75 m², all on one level, with sea views from every window. There are two bedrooms with queen beds, a bright kitchen and a dining table that looks out over the bay.</p>
       <p>Go down from the deck to the private pool and braai terrace. The Baskloof nature reserve starts across the road. You can park at the gate.</p>
       <p>Children and well-behaved dogs are welcome. The beach and the village café are seven minutes' walk away, and Cape Point is fifteen minutes by car.</p>
     </div>
-    <div class="media pair fade">
+    <div class="media pair">
       <img src="/img/lodge-dining-s.webp" alt="Dining table with sea views" loading="lazy">
       <img src="/img/lodge-wine-s.webp" alt="Candle and wine on the deck at dusk" loading="lazy">
     </div>
@@ -72,7 +74,7 @@
 
 <section id="details" style="background:var(--sand-2)">
   <div class="wrap details">
-    <div class="fade">
+    <div>
       <span class="eyebrow">What's there</span>
       <h2>Room for the family, and the dog</h2>
       <ul class="amen">
@@ -88,7 +90,7 @@
         <li>Well-behaved dogs welcome</li>
       </ul>
     </div>
-    <div class="card fade">
+    <div class="card">
       <h3>Good to know</h3>
       <dl>
         <dt>Check-in</dt><dd>from 15:00</dd>
@@ -102,9 +104,28 @@
   </div>
 </section>
 
+<!-- Review counts read from the Airbnb listing on 8 Dec 2026: 24 five-star reviews out of 30. Every quote is a five-star review, in the guest's own words. -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="revhead">
+      <span class="stars" aria-label="Five stars">★★★★★</span>
+      <h2><b>24</b> five-star reviews</h2>
+      <p class="lead" style="margin:0 auto">From guests who stayed at the Lodge, in their own words.</p>
+    </div>
+    <div class="wall">
+      <figure class="review"><span class="stars">★★★★★</span><blockquote>“We had a wonderful stay, with really beautiful views of the sea. It has a lovely beach house feel. The pool was a real treat for the hot summer afternoon as well as the braai area for the early evenings.”</blockquote><figcaption>Jenny · December 2025</figcaption></figure>
+      <figure class="review"><span class="stars">★★★★★</span><blockquote>“The perfect Airbnb! Exactly as described. We loved sitting on the deck to watch sunset.”</blockquote><figcaption>Laura · February 2025</figcaption></figure>
+      <figure class="review"><span class="stars">★★★★★</span><blockquote>“Such a peaceful and beautiful spot! The views are incredible, and it’s the perfect place to unwind and get out of your head for a while.”</blockquote><figcaption>Carey · November 2025</figcaption></figure>
+      <figure class="review"><span class="stars">★★★★★</span><blockquote>“Breathtaking views in a heavenly area of natural beauty and peace. Highly recommended.”</blockquote><figcaption>Josef · July 2025</figcaption></figure>
+      <figure class="review"><span class="stars">★★★★★</span><blockquote>“Beautiful 2 bedroomed house with magnificent seaviews. Great location within walking distance of the beach and small shop and restaurants.”</blockquote><figcaption>Candy · April 2026</figcaption></figure>
+      <figure class="review"><span class="stars">★★★★★</span><blockquote>“It was already our second stay at Francesca‘s house and we felt at home. Enjoyed the amazing view and incredible sunsets.”</blockquote><figcaption>Heiko · March 2025</figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <section id="booking" class="booking">
   <div class="wrap">
-    <div class="enquire fade">
+    <div class="enquire">
       <span class="eyebrow">Book direct</span>
       <h2>Tell us your dates</h2>
       <p>Send Francesca your dates and how many of you are coming. She'll reply with the price and how to book. Booking with us directly means no platform fees.</p>
@@ -118,7 +139,7 @@
 
 <div class="sticky">
   <div class="wrap">
-    <div><b>Hill Top Lodge</b><small>Private pool · Book direct, no platform fees</small></div>
+    <div><b>Hill Top Lodge</b><small><span class="stars">★★★★★</span> 24 five-star reviews · No platform fees</small></div>
     <a class="btn wa" href="https://wa.me/27713682195?text=Hi%20Francesca%2C%20is%20Hill%20Top%20Lodge%20free%20from%20...%20to%20...%20for%20...%20guests%3F">Ask for dates</a>
   </div>
 </div>

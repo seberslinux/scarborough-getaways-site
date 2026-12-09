@@ -1,6 +1,6 @@
 # scarboroughgetaways.com
 
-Static site for the Scarborough Loft and Hill Top Lodge. No build step.
+Static site for Scarborough Loft and Hilltop Lodge. No build step.
 
 - `index.html`, `the-scarborough-loft/`, `hill-top-lodge/`: the pages
 - `css/site.css`, `js/site.js`: styles, gallery lightbox, sticky bar, booking iframe height

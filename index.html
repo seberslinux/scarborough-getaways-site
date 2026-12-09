@@ -9,17 +9,19 @@
 <meta property="og:title" content="Scarborough Getaways">
 <meta property="og:description" content="Private sea-view stays above Scarborough beach, Cape Peninsula.">
 <meta property="og:image" content="https://scarboroughgetaways.com/img/loft-bath.webp">
-<link rel="preload" as="image" href="img/area-bay.webp">
+<link rel="preload" as="image" href="img/scarborough-beach.webp" imagesrcset="img/scarborough-beach-s.webp 1000w, img/scarborough-beach.webp 2400w" imagesizes="100vw">
 <link rel="preload" as="font" type="font/woff2" href="fonts/baskervville-latin-400-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="fonts/figtree-latin-wght-normal.woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%2366797a'/><path d='M4 19c4-3 8 3 12 0s8 3 12 0' stroke='white' stroke-width='2.2' fill='none'/></svg>">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 </head>
 <body>
 
 <nav class="nav">
   <div class="wrap">
-    <a class="brand" href="/">Scarborough Getaways</a>
+    <a class="brand" href="/"><img src="img/logo.png" alt="Scarborough Getaways" width="441" height="76"></a>
     <button class="menu" aria-expanded="false" aria-controls="navlinks">Menu</button>
     <ul id="navlinks">
       <li><a href="/the-scarborough-loft/">The Loft</a></li>
@@ -32,7 +34,7 @@
 </nav>
 
 <header class="hero">
-  <img src="img/area-bay.webp" alt="Scarborough bay from the hill above the village" fetchpriority="high">
+  <img src="img/scarborough-beach.webp" srcset="img/scarborough-beach-s.webp 1000w, img/scarborough-beach.webp 2400w" sizes="100vw" alt="Scarborough beach on a misty morning, with the mountain behind the village" fetchpriority="high">
   <div class="over">
     <div>
       <h1>Scarborough Getaways</h1>
@@ -51,7 +53,7 @@
     </div>
     <div class="cards">
       <a class="card" href="/the-scarborough-loft/">
-        <div class="ph"><img src="img/loft-bath-s.webp" srcset="img/loft-bath-s.webp 900w, img/loft-bath.webp 1800w" sizes="(max-width:900px) 100vw, 600px" alt="Freestanding bath at a window over the bay" loading="lazy"></div>
+        <div class="ph"><img src="img/loft-bath-s.webp" srcset="img/loft-bath-s.webp 1000w, img/loft-bath.webp 2400w" sizes="(max-width:900px) 100vw, 600px" alt="Freestanding bath at a window over the bay" loading="lazy"></div>
         <h3>The Scarborough Loft</h3>
         <p class="place">Scarborough, Cape Peninsula</p>
         <p>A private open-plan loft with windows on three sides, a freestanding bath at the window and an extra-length queen bed facing the bay. For two, with a sleeping nook for a young child.</p>
@@ -60,7 +62,7 @@
         <span class="txt">View the Loft</span>
       </a>
       <a class="card" href="/hill-top-lodge/">
-        <div class="ph"><img src="img/lodge-pool-s.webp" srcset="img/lodge-pool-s.webp 900w, img/lodge-pool.webp 1800w" sizes="(max-width:900px) 100vw, 600px" alt="The private pool below Hill Top Lodge with the sea beyond" loading="lazy"></div>
+        <div class="ph"><img src="img/lodge-pool-s.webp" srcset="img/lodge-pool-s.webp 1000w, img/lodge-pool.webp 2000w" sizes="(max-width:900px) 100vw, 600px" alt="The private pool below Hill Top Lodge with the sea beyond" loading="lazy"></div>
         <h3>Hill Top Lodge</h3>
         <p class="place">Scarborough, Cape Peninsula</p>
         <p>A single-level, two-bedroom house with the ocean in every window, a private pool and a braai terrace. For a family or two couples; well-behaved dogs welcome.</p>
@@ -89,9 +91,9 @@
       </ul>
     </div>
     <div class="pics">
-      <img src="img/area-beach-s.webp" srcset="img/area-beach-s.webp 900w, img/area-beach.webp 1800w" sizes="(max-width:900px) 100vw, 600px" alt="Scarborough beach and the lagoon" loading="lazy">
-      <img src="img/area-cliffs-s.webp" alt="The cliffs south of the village" loading="lazy">
-      <img src="img/area-village-s.webp" alt="The village below the reserve" loading="lazy">
+      <img src="img/area-beach-s.webp" srcset="img/area-beach-s.webp 1000w, img/area-beach.webp 2000w" sizes="(max-width:900px) 100vw, 600px" alt="Scarborough beach and the lagoon" loading="lazy">
+      <img src="img/area-cliffs-s.webp" srcset="img/area-cliffs-s.webp 1000w, img/area-cliffs.webp 2000w" sizes="(max-width:900px) 92vw, 760px" alt="The cliffs south of the village" loading="lazy">
+      <img src="img/area-village-s.webp" srcset="img/area-village-s.webp 1000w, img/area-village.webp 2000w" sizes="(max-width:900px) 92vw, 760px" alt="The village below the reserve" loading="lazy">
     </div>
   </div>
 </section>

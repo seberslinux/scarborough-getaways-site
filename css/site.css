@@ -208,3 +208,20 @@ footer p{color:rgba(255,255,255,.88)}
   .frame iframe{min-height:640px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track img,.card img{transition:none}}
+
+/* Cookie consent banner */
+.cc-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 30px rgba(0,0,0,.12);padding:16px 20px;display:flex;align-items:center;gap:20px}
+.cc-banner p{margin:0;font-size:.88rem;line-height:1.55;color:var(--ink-2)}
+.cc-banner a{color:var(--ink);text-decoration:underline}
+.cc-actions{display:flex;gap:10px;flex-shrink:0}
+.cc-actions .btn{padding:10px 20px}
+.cookie-link{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer}
+.cookie-link:hover{text-decoration:underline}
+@media(max-width:700px){.cc-banner{flex-direction:column;align-items:stretch;left:0;right:0;bottom:0;border-radius:0;border-width:1px 0 0}.cc-actions .btn{flex:1}}
+.prose{max-width:760px}
+.prose h1{margin-bottom:6px}
+.prose h2{font-size:1.5rem;margin:34px 0 10px}
+.prose ul{padding-left:20px}
+.prose li{margin:6px 0}
+.prose a{text-decoration:underline}
+.prose .muted{color:var(--ink-2);font-size:.9rem}

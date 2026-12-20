@@ -128,4 +128,40 @@
       }, 5000);
     });
   }
+
+  // Guest reviews: the latest five-star ones from the booking app, in place
+  // of the quotes written into the page. Those stay whenever the app cannot
+  // be reached or has too few, so the section is never empty.
+  var BOOK = 'https://book.scarboroughgetaways.com/book/';
+  var HOUSE = { 'the-loft': 'Scarborough Loft', 'hill-top-lodge': 'Hilltop Lodge' };
+  document.querySelectorAll('.quotes[data-reviews]').forEach(function (box) {
+    var slugs = box.getAttribute('data-reviews').split(/\s+/).filter(Boolean);
+    var want = box.querySelectorAll('.quote').length || 3;
+    var both = slugs.length > 1;
+    Promise.all(slugs.map(function (slug) {
+      return fetch(BOOK + slug + '/reviews?limit=' + want)
+        .then(function (r) { return r.ok ? r.json() : { reviews: [] }; })
+        .then(function (j) { return (j.reviews || []).map(function (rv) { rv.house = HOUSE[slug] || ''; return rv; }); })
+        .catch(function () { return []; });
+    })).then(function (lists) {
+      // Taken in turn from each house, newest first, so the home page shows both.
+      var picked = [];
+      for (var i = 0; picked.length < want && lists.some(function (l) { return l[i]; }); i++) {
+        lists.forEach(function (l) { if (l[i] && picked.length < want) picked.push(l[i]); });
+      }
+      if (picked.length < want) return;
+      box.textContent = '';
+      picked.forEach(function (rv) {
+        var fig = document.createElement('figure');
+        fig.className = 'quote';
+        var p = document.createElement('p');
+        p.textContent = '\u201C' + rv.text + '\u201D';
+        var cite = document.createElement('cite');
+        cite.textContent = [rv.name, both ? rv.house : rv.platform, rv.date].filter(Boolean).join(' \u00B7 ');
+        fig.appendChild(p);
+        fig.appendChild(cite);
+        box.appendChild(fig);
+      });
+    });
+  });
 })();

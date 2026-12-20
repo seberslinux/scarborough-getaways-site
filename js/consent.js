@@ -13,7 +13,7 @@
  * not part of this.
  */
 (function () {
-  var GA_ID = '';
+  var GA_ID = 'G-V8Q83PL2ES';
   var KEY = 'sg-consent';
   var YEAR = 365 * 86400000;
   if (!GA_ID) return;

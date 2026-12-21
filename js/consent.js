@@ -118,7 +118,7 @@
     if (!a) return;
     var href = a.getAttribute('href') || '';
     var where = { link_text: (a.textContent || '').trim().slice(0, 60), page: location.pathname };
-    if (href.indexOf('book.scarboroughgetaways.com') !== -1 || href === '#stay') track('book_click', where);
+    if (href.indexOf('book.scarboroughgetaways.com') !== -1 || /#stay$/.test(href)) track('book_click', where);
     else if (href.indexOf('wa.me/') !== -1) track('whatsapp_click', where);
     else if (href.indexOf('mailto:') === 0) track('email_click', where);
   }, true);

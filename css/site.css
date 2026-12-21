@@ -240,3 +240,18 @@ footer p{color:rgba(255,255,255,.88)}
 .prose li{margin:6px 0}
 .prose a{text-decoration:underline}
 .prose .muted{color:var(--ink-2);font-size:.9rem}
+
+/* Booking section on narrow screens: heading, then the calendar, then the notes,
+   so a tap on "Book" lands on the calendar and not on a block of text */
+.when-cal.label,.when-nocal.label{display:none}
+.has-cal .when-cal.label{display:block}
+html:not(.has-cal) .when-nocal.label{display:block}
+#stay{scroll-margin-top:72px}
+@media(max-width:900px){
+  .stayblock .wrap{row-gap:0}
+  .stayblock .wrap>div:first-child{display:contents}
+  .stayblock .wrap>div:first-child>p{order:2}
+  .stayblock .wrap>div:first-child>p.when-nocal{order:0;margin-bottom:20px}
+  .stayblock .wrap>div:first-child>h2{margin-bottom:20px}
+  .stayblock .wrap>div:first-child~div{margin-bottom:24px}
+}

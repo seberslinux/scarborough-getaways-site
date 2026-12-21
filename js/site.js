@@ -14,6 +14,26 @@
     });
   }
 
+  // "Book" in the header opens a short list of the two houses
+  var bookmenu = document.querySelector('.bookmenu');
+  if (bookmenu) {
+    var bookbtn = bookmenu.querySelector('button');
+    var setBook = function (open) {
+      bookmenu.classList.toggle('open', open);
+      bookbtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    bookbtn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      setBook(!bookmenu.classList.contains('open'));
+    });
+    document.addEventListener('click', function (e) {
+      if (!bookmenu.contains(e.target)) setBook(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && bookmenu.classList.contains('open')) { setBook(false); bookbtn.focus(); }
+    });
+  }
+
   // Dates bar: pass the chosen dates to the booking calendar and scroll to it
   var dates = document.querySelector('.dates form');
   var frame = document.getElementById('sg-booking');

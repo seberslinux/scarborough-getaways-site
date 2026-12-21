@@ -16,7 +16,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The view over Scarborough and the Atlantic from the deck">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","@id":"https://scarboroughgetaways.com/hill-top-lodge/#stay","name":"Hilltop Lodge","alternateName":"Hill Top Lodge","url":"https://scarboroughgetaways.com/hill-top-lodge/","description":"A single-level, two-bedroom house above Scarborough with the ocean in every window, a private pool and a braai terrace.","image":["https://scarboroughgetaways.com/img/og-lodge.jpg","https://scarboroughgetaways.com/img/lodge-deck.webp","https://scarboroughgetaways.com/img/lodge-pool2.webp"],"telephone":"+27713682195","email":"info@scarboroughgetaways.com","address":{"@type":"PostalAddress","addressLocality":"Scarborough","addressRegion":"Western Cape","addressCountry":"ZA"},"geo":{"@type":"GeoCoordinates","latitude":-34.2003,"longitude":18.3741},"priceRange":"From R1,900 per night","checkinTime":"15:00","checkoutTime":"10:00","numberOfRooms":2,"petsAllowed":true,"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Sea view","value":true},{"@type":"LocationFeatureSpecification","name":"Private pool","value":true},{"@type":"LocationFeatureSpecification","name":"Braai terrace","value":true},{"@type":"LocationFeatureSpecification","name":"Deck","value":true},{"@type":"LocationFeatureSpecification","name":"Full kitchen","value":true},{"@type":"LocationFeatureSpecification","name":"Single level","value":true}],"parentOrganization":{"@id":"https://scarboroughgetaways.com/#business"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","@id":"https://scarboroughgetaways.com/hill-top-lodge/#stay","name":"Hilltop Lodge","alternateName":"Hill Top Lodge","url":"https://scarboroughgetaways.com/hill-top-lodge/","description":"A single-level, two-bedroom house above Scarborough with the ocean in every window, a private pool and a braai terrace.","image":["https://scarboroughgetaways.com/img/og-lodge.jpg","https://scarboroughgetaways.com/img/lodge-deck.webp","https://scarboroughgetaways.com/img/lodge-pool2.webp"],"telephone":"+27713682195","email":"info@scarboroughgetaways.com","address":{"@type":"PostalAddress","streetAddress":"51 Hill Top Street","addressLocality":"Scarborough","addressRegion":"Western Cape","addressCountry":"ZA"},"geo":{"@type":"GeoCoordinates","latitude":-34.2003,"longitude":18.3741},"priceRange":"From R1,900 per night","checkinTime":"15:00","checkoutTime":"10:00","numberOfRooms":2,"petsAllowed":true,"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Sea view","value":true},{"@type":"LocationFeatureSpecification","name":"Private pool","value":true},{"@type":"LocationFeatureSpecification","name":"Braai terrace","value":true},{"@type":"LocationFeatureSpecification","name":"Deck","value":true},{"@type":"LocationFeatureSpecification","name":"Full kitchen","value":true},{"@type":"LocationFeatureSpecification","name":"Single level","value":true}],"parentOrganization":{"@id":"https://scarboroughgetaways.com/#business"}}</script>
 <link rel="preload" as="image" href="/img/lodge-deck.webp" imagesrcset="/img/lodge-deck-s.webp 1000w, /img/lodge-deck.webp 2400w" imagesizes="100vw">
 <link rel="preload" as="font" type="font/woff2" href="/fonts/baskervville-latin-400-normal.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/fonts/figtree-latin-wght-normal.woff2" crossorigin>
@@ -36,7 +36,7 @@
       <li><a href="/hill-top-lodge/">Hilltop Lodge</a></li>
       <li><a href="/#scarborough">Scarborough</a></li>
       <li><a href="/#contact">Contact</a></li>
-      <li><a class="btn" href="#stay">Check availability</a></li>
+      <li><a class="btn" href="#stay"><span class="when-cal">Book</span><span class="when-nocal">Enquire</span></a></li>
     </ul>
   </div>
 </nav>
@@ -57,7 +57,7 @@
     <form data-target="#stay">
       <div><label for="ci">Check-in</label><input id="ci" name="arrival" type="date"></div>
       <div><label for="co">Check-out</label><input id="co" name="departure" type="date"></div>
-      <button class="btn" type="submit">Check availability</button>
+      <button class="btn" type="submit"><span class="when-cal">Book</span><span class="when-nocal">Enquire</span></button>
     </form>
   </div>
 </div>
@@ -89,7 +89,7 @@
       </details>
 
       <div class="actions">
-        <a class="btn" href="#stay">Check availability</a>
+        <a class="btn" href="#stay"><span class="when-cal">Book</span><span class="when-nocal">Enquire</span></a>
         <a class="btn ghost" href="#gallery">Photographs</a>
       </div>
     </div>
@@ -206,8 +206,9 @@
 <section class="section stayblock" id="stay">
   <div class="wrap">
     <div>
-      <span class="label">Stay at</span>
-      <h2>Hilltop Lodge</h2>
+      <span class="label when-cal">Book direct</span>
+      <span class="label when-nocal">Enquire direct</span>
+      <h2><span class="when-cal">Book</span><span class="when-nocal">Stay at</span> Hilltop Lodge</h2>
       <p class="lead when-nocal" style="margin-top:16px">Send us your dates and the number of guests. We confirm availability and the exact rate directly, and you pay us directly.</p>
       <p class="lead when-cal" style="margin-top:16px">Choose your dates to see the exact rate. Direct bookings are paid by card through Paystack and confirmed at once by email.</p>
       <p class="direct when-cal">Booking here costs less than the same dates on Airbnb: there are no platform fees, and the calendar shows both prices.</p>
@@ -246,12 +247,12 @@
 </section>
 
 <section class="map" aria-label="Location">
-  <iframe src="https://www.google.com/maps?q=Scarborough,+Cape+Town,+South+Africa&z=13&output=embed" title="Map of Scarborough, Cape Town" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  <iframe src="https://www.google.com/maps?q=51+Hill+Top+Street,+Scarborough,+Cape+Town,+South+Africa&z=16&output=embed" title="Map showing Hilltop Lodge, 51 Hill Top Street, Scarborough" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 </section>
 
 <div class="bar">
   <b>Hilltop Lodge</b>
-  <a class="btn" href="#stay">Check availability</a>
+  <a class="btn" href="#stay"><span class="when-cal">Book</span><span class="when-nocal">Enquire</span></a>
 </div>
 
 <footer id="contact">
@@ -276,7 +277,7 @@
       <div>
         <h3>Book</h3>
         <ul>
-          <li><a href="/the-scarborough-loft/#stay">Check availability: the Loft</a></li>
+          <li><a href="/the-scarborough-loft/#stay">Book the Loft</a></li>
           <li><a href="/hill-top-lodge/#stay">Book or enquire: Hilltop Lodge</a></li>
         </ul>
       </div>

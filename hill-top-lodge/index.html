@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hilltop Lodge | Two-bedroom sea-view house with a private pool, Scarborough</title>
-<meta name="description" content="A single-level, two-bedroom house above Scarborough with the ocean in every window, a private pool and a braai terrace. Sleeps 4. Seven minutes' walk from the beach. Seasonal rates and direct enquiries.">
+<meta name="description" content="A single-level, two-bedroom house above Scarborough with the ocean in every window, a private pool and a braai terrace. Sleeps 4. Seven minutes' walk from the beach. Seasonal rates; book direct.">
 <link rel="canonical" href="https://scarboroughgetaways.com/hill-top-lodge/">
 <meta property="og:title" content="Hilltop Lodge">
 <meta property="og:description" content="The ocean in every window, a private pool, seven minutes' walk from Scarborough beach.">
@@ -49,7 +49,7 @@
     <form data-target="#stay">
       <div><label for="ci">Check-in</label><input id="ci" name="arrival" type="date"></div>
       <div><label for="co">Check-out</label><input id="co" name="departure" type="date"></div>
-      <button class="btn" type="submit">Enquire about these dates</button>
+      <button class="btn" type="submit">Check availability</button>
     </form>
   </div>
 </div>
@@ -76,7 +76,7 @@
             <tr><th>Winter <small>May – September · minimum 2 nights</small></th><td>from R1,900</td></tr>
             <tr><th>Spring <small>October – 15 December · minimum 2 nights</small></th><td>from R2,100</td></tr>
           </table>
-          <p class="note">Rates are per night for direct bookings and vary with the date and day of the week. A service and cleaning charge of R500 applies per stay. Send us your dates and we confirm availability and the exact rate.</p>
+          <p class="note">Rates are per night for direct bookings and vary with the date and day of the week. A service and cleaning charge of R500 applies per stay.<span class="when-nocal"> Send us your dates and we confirm availability and the exact rate.</span><span class="when-cal"> The calendar shows the exact rate for your dates.</span></p>
         </div>
       </details>
 
@@ -163,16 +163,18 @@
           <li>Check-in from 15:00; check-out by 10:00</li>
           <li>Minimum stay two nights</li>
           <li>No smoking or vaping indoors</li>
-          <li>Booking terms are confirmed with your enquiry</li>
+          <li class="when-nocal">Booking terms are confirmed with your enquiry</li>
+          <li class="when-cal">Payment by card through Paystack at the time of booking; the full terms are shown before payment</li>
         </ul></div>
       </details>
       <details class="last">
         <summary>Frequently asked questions</summary>
         <div class="dbody">
           <p><b>Is the pool private?</b><br>Yes. It is reached by steps from the deck and is for guests of the house only.</p>
-          <p><b>Can we bring our dog?</b><br>Well-behaved dogs are welcome; please mention your dog when you enquire.</p>
+          <p><b>Can we bring our dog?</b><br>Well-behaved dogs are welcome; please mention your dog when you book or enquire.</p>
           <p><b>How far is the beach?</b><br>A seven-minute walk. The village café is five minutes away.</p>
-          <p><b>How do I book?</b><br>Send us your dates and the number of guests. We confirm availability and the rate, and you pay directly.</p>
+          <p class="when-nocal"><b>How do I book?</b><br>Send us your dates and the number of guests. We confirm availability and the rate, and you pay directly.</p>
+          <p class="when-cal"><b>How do I book?</b><br>Choose your dates in the calendar below and pay by card. Your confirmation arrives by email at once. You can also send us your dates on WhatsApp.</p>
         </div>
       </details>
     </div>
@@ -198,15 +200,24 @@
     <div>
       <span class="label">Stay at</span>
       <h2>Hilltop Lodge</h2>
-      <p class="lead" style="margin-top:16px">Send us your dates and the number of guests. We confirm availability and the exact rate directly, and you pay us directly.</p>
+      <p class="lead when-nocal" style="margin-top:16px">Send us your dates and the number of guests. We confirm availability and the exact rate directly, and you pay us directly.</p>
+      <p class="lead when-cal" style="margin-top:16px">Choose your dates to see the exact rate. Direct bookings are paid by card through Paystack and confirmed at once by email.</p>
+      <p class="when-cal" style="font-size:.92rem;color:var(--ink-2)">Questions before you book, or bringing a dog? <a class="txt" href="https://wa.me/27713682195?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20Hilltop%20Lodge.">Enquire on WhatsApp</a></p>
     </div>
-    <div class="enquiry">
+    <!-- The calendar shows once the booking page answers; until then, and
+         whenever it cannot be reached, the enquiry box below stands in. -->
+    <div>
+    <div class="frame pending">
+      <iframe id="sg-booking" src="https://book.scarboroughgetaways.com/book/hill-top-lodge?embed=1" title="Check availability and book Hilltop Lodge"></iframe>
+    </div>
+    <div class="enquiry" id="sg-fallback">
       <h3>Enquire about your dates</h3>
       <p style="color:var(--ink-2)">WhatsApp is the quickest way to reach us; email is answered within the day.</p>
       <div class="actions">
         <a class="btn" id="wa-enquire" data-href="https://wa.me/27713682195?text=Hello%2C%20is%20Hilltop%20Lodge%20available%20from%20...%20to%20...%20for%20...%20guests%3F" href="https://wa.me/27713682195?text=Hello%2C%20is%20Hilltop%20Lodge%20available%20from%20...%20to%20...%20for%20...%20guests%3F">Enquire on WhatsApp</a>
         <a class="btn ghost" href="mailto:info@scarboroughgetaways.com?subject=Hilltop%20Lodge%20dates">Enquire by email</a>
       </div>
+    </div>
     </div>
   </div>
 </section>
@@ -257,7 +268,7 @@
         <h3>Book</h3>
         <ul>
           <li><a href="/the-scarborough-loft/#stay">Check availability: the Loft</a></li>
-          <li><a href="/hill-top-lodge/#stay">Enquire: Hilltop Lodge</a></li>
+          <li><a href="/hill-top-lodge/#stay">Book or enquire: Hilltop Lodge</a></li>
         </ul>
       </div>
     </div>

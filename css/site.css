@@ -56,6 +56,9 @@ strong,b{font-weight:500}
 .hero p{margin:18px auto 0;font-size:1rem;color:rgba(255,255,255,.92);text-shadow:0 1px 10px rgba(0,0,0,.4)}
 .hero .pin{display:inline-block;margin-top:18px;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
 .hero .pin:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;border:1px solid #fff;margin:0 8px 1px 0}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
+.hero .cta .btn{background:rgba(255,255,255,.94);border-color:transparent;color:var(--ink)}
+.hero .cta .btn:hover{background:#fff}
 .hero.plain .over{background:linear-gradient(rgba(20,26,28,0),rgba(20,26,28,.18))}
 
 /* dates bar beneath the hero */
@@ -146,6 +149,7 @@ details[open] summary:after{transform:rotate(225deg);margin-bottom:-4px}
 .when-cal{display:none}
 .has-cal .when-cal{display:revert}
 .has-cal .when-nocal{display:none}
+.direct{font-size:.92rem;color:var(--ink-2)}
 .enquiry{border:1px solid var(--line);padding:clamp(24px,4vw,44px)}
 .enquiry .actions{margin-top:18px}
 
@@ -195,6 +199,9 @@ footer p{color:rgba(255,255,255,.88)}
   .bar .btn{padding:11px 16px;white-space:nowrap;font-size:.7rem}
   .bar b{font-size:.95rem;line-height:1.2}
   body{padding-bottom:64px}
+  .bar.two .btn{flex:1}
+  /* the home page has the bar's two buttons already; the hero's would say it twice */
+  .hero .cta{display:none}
 }
 @media(max-width:480px){.facts{grid-template-columns:1fr}.hero p{font-size:.95rem}}
 
@@ -224,6 +231,8 @@ footer p{color:rgba(255,255,255,.88)}
 .cookie-link{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer}
 .cookie-link:hover{text-decoration:underline}
 @media(max-width:700px){.cc-banner{flex-direction:column;align-items:stretch;left:0;right:0;bottom:0;border-radius:0;border-width:1px 0 0}.cc-actions .btn{flex:1}}
+/* sit above the small-screen action bar, which is the way to book */
+@media(max-width:760px){body:has(.bar) .cc-banner{bottom:64px}}
 .prose{max-width:760px}
 .prose h1{margin-bottom:6px}
 .prose h2{font-size:1.5rem;margin:34px 0 10px}

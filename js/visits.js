@@ -33,7 +33,7 @@
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
     var href = a.getAttribute('href') || '';
-    if (href.indexOf('book.scarboroughgetaways.com') !== -1 || href === '#stay') send('book_click');
+    if (href.indexOf('book.scarboroughgetaways.com') !== -1 || /#stay$/.test(href)) send('book_click');
     else if (href.indexOf('wa.me/') !== -1) send('whatsapp_click');
     else if (href.indexOf('mailto:') === 0) send('email_click');
   }, true);

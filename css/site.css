@@ -82,9 +82,9 @@ strong,b{font-weight:500}
 .dates input{width:100%;height:46px;border:1px solid rgba(255,255,255,.35);border-radius:3px;background:#fff;color:var(--ink);font:300 .95rem var(--sans);padding:0 12px}
 .dates .btn{height:46px;border-color:#fff;background:#fff;color:var(--tone-d)}
 .dates .btn:hover{background:transparent;color:#fff}
-.dates form.one{grid-template-columns:1fr auto;align-items:center}
-.dates form.one p{margin:0;font-size:.98rem;line-height:1.45;color:rgba(255,255,255,.92)}
-@media(max-width:700px){.dates form,.dates form.one{grid-template-columns:1fr 1fr}.dates .btn,.dates form.one p{grid-column:1/-1}.dates form.one p{text-align:center}}
+.dates form.one{display:flex;justify-content:center}
+.dates form.one .btn{min-width:260px}
+@media(max-width:700px){.dates form{grid-template-columns:1fr 1fr}.dates .btn{grid-column:1/-1}.dates form.one .btn{width:100%}}
 
 /* title block */
 .title{padding:44px 0 64px}

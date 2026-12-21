@@ -115,6 +115,9 @@
       if (d.type !== 'sg-booking-height') return;
       reported = true;
       if (fallback) fallback.hidden = true;
+      // Wording that depends on there being a calendar (.when-cal / .when-nocal)
+      document.documentElement.classList.add('has-cal');
+      if (frame.parentNode) frame.parentNode.classList.remove('pending');
       frame.style.visibility = '';
       frame.style.height = (Number(d.height) + 8) + 'px';
     });
